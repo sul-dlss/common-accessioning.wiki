@@ -16,3 +16,10 @@ Resque.redis.lrange("queue:accessionWF_default",0,-1).each do |job|
   druids << druid
 end
 ```
+
+# Destroy Jobs (by class and by args)
+
+```ruby
+Resque::Job.destroy('accessionWF_default', 'Robots::DorRepo::Accession::DescriptiveMetadata', "druid:md898kw3185")` # destroy all descMD jobs for a given druid in a named queue
+Resque::Job.destroy('accessionWF_default', 'Robots::DorRepo::Accession::DescriptiveMetadata')` # destroy all descMD jobs in the named queue
+```
