@@ -1,6 +1,6 @@
 # OCR
 
-OCR runs as it's own workflow, and it runs after common accessioning is run, in it's own version of the object.  For more information on the architectural choices, see https://github.com/sul-dlss-labs/engineering-design-adrs/blob/main/0022-derivative-generation.md
+OCR runs as its own workflow, and it runs after common accessioning is run, in its own version of the object.  For more information on the architectural choices, see https://github.com/sul-dlss-labs/engineering-design-adrs/blob/main/0022-derivative-generation.md
 
 OCR is run using ABBYY, which is Windows server installed on it's own server.  The ABBYY instance is managed by Ops and DPG and is also used by the Goobi system.  Goobi is used by DPG for certain imaging workflows (e.g. scanning).
 
