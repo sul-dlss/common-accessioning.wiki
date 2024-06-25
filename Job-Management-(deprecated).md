@@ -1,4 +1,4 @@
-Welcome to the common-accessioning wiki!
+_**NOTE: the below code was written before the robots were switched from Resque to Sidekiq.  Resque-specific calls and concepts need to be replaced with ActiveJob or Sidekiq calls/concepts.**_
 
 # Find Runaway Jobs
 
