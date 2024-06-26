@@ -12,13 +12,19 @@ For additional information on the workcycle that produced the OCR code, see http
 
 ### Cleanup
 
-There is a step in the workflow called "ocr-workspace-cleanup" which should remove most intermediate files in the shared ABBYY mount that are no longer needed once the workflow is complete.  However, testing and/or mount issues and/or images placed in the EXCEPTIONS folder may get left behind.  A rake task is provided to do cleanup:
+There is a step in the workflow called "ocr-workspace-cleanup" which should remove most intermediate files in the shared ABBYY mount that are no longer needed once the workflow is complete.  However, testing and/or mount issues and/or images placed in the EXCEPTIONS folder may get left behind.  A rake task is provided to do cleanup.  It defaults to a dry run mode that tells what would be deleted if no options are provided:
 
-```
+Dry run (default):
+```sh
 ROBOT_ENVIRONMENT=production bundle exec rake abbyy:cleanup
 ```
 
-This will:
+❗ Delete for real (pass `true` for `should_perform_deletions`):
+```sh
+ROBOT_ENVIRONMENT=production bundle exec rake 'abbyy:cleanup[true]'
+```
+
+It will (report on or actually perform, depending on the arguments passed to the task):
 
 1. Delete empty INPUT folders
 2. Delete empty OUTPUT folders
