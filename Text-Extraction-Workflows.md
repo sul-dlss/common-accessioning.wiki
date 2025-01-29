@@ -1,4 +1,4 @@
-## OCR
+# OCR
 
 OCR runs as its own workflow, and it runs after common accessioning is run, in its own version of the object.  For more information on the architectural choices, see https://github.com/sul-dlss-labs/engineering-design-adrs/blob/main/0022-derivative-generation.md
 
@@ -10,7 +10,7 @@ Additional information on what do if there are outages with ABYY or the watcher 
 
 For additional information on the workcycle that produced the OCR code, see https://drive.google.com/drive/u/1/folders/13-mfhKMiWg7A8J7GLnAkH1jLRMXD6HVY
 
-### Cleanup
+## Cleanup
 
 There is a step in the workflow called "ocr-workspace-cleanup" which should remove most intermediate files in the shared ABBYY mount that are no longer needed once the workflow is complete.  However, testing and/or mount issues and/or images placed in the EXCEPTIONS folder may get left behind.  A rake task is provided to do cleanup.  It defaults to a dry run mode that tells what would be deleted if no options are provided:
 
@@ -31,3 +31,5 @@ It will (report on or actually perform, depending on the arguments passed to the
 3. Delete XML ticket files older than 1 week
 4. Delete (success) XML result files older than 1 week
 5. Delete (failed) XML result files and images in the EXCEPTIONS folder older than 1 month
+
+# Speech To Text
