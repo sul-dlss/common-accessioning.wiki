@@ -40,5 +40,5 @@ Speech to text runs as its own workflow, and it runs after common accessioning i
 
 Similar to OCR, the logic for deciding when to run the workflow is based on object type, available content, and the user's input (which is passed to the robots via workflow variables).
 
-Caption files themselves 
+Caption files themselves are produced in AWS by Whisper.
  
