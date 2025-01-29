@@ -36,9 +36,11 @@ It will (report on or actually perform, depending on the arguments passed to the
 
 # Speech To Text
 
-Speech to text runs as its own workflow, and it runs after common accessioning is run, in its own version of the object. 
+Speech to text runs as its own workflow, called speechToTextWF, and it runs after common accessioning is run, in its own version of the object. 
 
-Similar to OCR, the logic for deciding when to run the workflow is based on object type, available content, and the user's input (which is passed to the robots via workflow variables).
+Similar to OCR, the logic for deciding when to run the workflow is based on object type, available content, and the user's input (which is passed to the robots via workflow variables from Argo and pre-assembly).
 
 Caption files themselves are produced in AWS by Whisper.
+
+See additional information at https://github.com/sul-dlss/DevOpsDocs/blob/master/projects/common-accessioning/common-accessioning-ops-concerns.md and https://github.com/sul-dlss/DevOpsDocs/blob/master/projects/speech-to-text/speech-to-text-ops-concerns.md 
  
